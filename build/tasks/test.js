@@ -1,9 +1,6 @@
 const execSync = require('child_process').execSync;
 const chalk = require('chalk');
 
-/*eslint-env node */
-('use strict');
-
 module.exports = function (grunt) {
   grunt.registerMultiTask(
     'test',

@@ -1,5 +1,3 @@
-/*eslint-env node */
-'use strict';
 const buildRules = require('../configure');
 const format = require('../shared/format');
 

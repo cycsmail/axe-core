@@ -1,5 +1,3 @@
-/*eslint-env node */
-'use strict';
 var http = require('http');
 module.exports = function (grunt) {
   function getLine(data, start) {

@@ -1,6 +1,3 @@
-/*eslint-env node */
-'use strict';
-
 const { roles, aria: props } = require('aria-query');
 const format = require('../shared/format');
 
