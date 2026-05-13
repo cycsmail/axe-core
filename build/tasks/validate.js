@@ -1,3 +1,5 @@
+'use strict';
+
 var revalidator = require('revalidator').validate,
   fs = require('fs'),
   path = require('path');

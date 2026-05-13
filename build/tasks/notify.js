@@ -1,5 +1,7 @@
 const { notify } = require('node-notifier');
 
+('use strict');
+
 module.exports = function (grunt) {
   grunt.registerMultiTask(
     'notify',

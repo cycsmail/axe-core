@@ -1,4 +1,6 @@
 /*eslint max-len: off */
+'use strict';
+
 var clone = require('clone');
 var doT = require('@deque/dot');
 var templates = require('./templates');
